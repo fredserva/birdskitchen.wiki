@@ -1,3 +1,3 @@
 * [Welcome](Home)
-* [Get started](Start)
+* [Get started](Get_Started)
    * [Preferences](Preferences)
