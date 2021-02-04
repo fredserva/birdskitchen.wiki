@@ -7,5 +7,5 @@ Default settings are :
 - Athens theme
 - English language
 
-If you want to change these settings, click the Gear icon :one:
+If you want to change these settings, click the Gear icon **1**
 or use the Ctrl+Comma (Windows & Linux) or Command+Comma (Mac) keyboard shortcut.
