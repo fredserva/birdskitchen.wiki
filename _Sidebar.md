@@ -1,3 +1,8 @@
 * [Welcome](Home)
 * [Get started](Get_Started)
    * [Preferences](Preferences)
+      * [Storage](Storage)
+      * [Theme](Theme)
+      * [Language](Language)
+      * [Help](Help)
+    * [The Main Screen](Main_Screen)

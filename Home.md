@@ -5,4 +5,6 @@
 </p>
 This wiki serves as documentation for the application.
 
-Check out the sidebar for more pages.
+Check out the sidebar for more pages or...
+
+[[Get_Started]]
