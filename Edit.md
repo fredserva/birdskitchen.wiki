@@ -1,5 +1,5 @@
 ## The Edit Screen
-Here’s the screen you get to when you click on *New Recipe*:
+Here’s the screen you get to when you click on *New Recipe* (see screenshot `A` below):
 
 Only one field is mandatory: the title of the recipe.
 
