@@ -6,7 +6,7 @@ Only one field is mandatory: the title of the recipe.
 Let's detail the icons.
 
 **Top right of the screen** (from left to right):
-- the Globe icon `1`: import a recipe
+- the Globe icon `1`: import a recipe (Read about the Recipe [[Import]] )
 - the Becher icon `2`: open the Unit converter
 - the Disk icon `3`: save the recipe
 - the X icon `4`: quit the screen
